@@ -1,0 +1,93 @@
+body{
+    font-family: serif;
+    background-color: hsl(59, 64%, 68%);
+    padding: 35px;
+}
+
+.box{
+    max-width: 420px;
+    font-size: 30px;
+    margin: auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 10px 5px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    font-size: 50px;
+    text-align: center;
+
+}
+
+h2 {
+    margin-top:0px;
+    text-align:center;
+    text-shadow: 15px;
+}
+
+
+#taskInput {
+    width: 90%;
+    padding: 15px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+}
+
+button{
+    width: 97%;
+    margin-top: 10px;
+    color: white;
+    background-color: #1d1df7;
+    padding: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3 ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.01);
+}
+
+ul{
+    list-style: none;
+    padding: 0px;
+    margin-top: 10px;
+}
+
+li{
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+/* background:#eee;
+padding:10px;
+border-radius:5px;
+margin-bottom:8px; */
+
+}
+li span{
+    flex:1;
+    margin-right:10px;
+}
+
+.del{
+    color: white;
+    background-color: #e33c2a;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+
+.del:hover{
+    transform: scale(1.0);
+}
